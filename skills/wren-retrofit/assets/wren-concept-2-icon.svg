@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="iconGrad2" x1="20" y1="14" x2="134" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="36" fill="#0F172A"/>
+  <g transform="translate(6, 12)">
+    <path d="M30 14 C23 24, 22 33, 28 42 L48 64 L57 57 L30 14 Z" fill="url(#iconGrad2)"/>
+    <path d="M46 58 L22 74 L46 90" stroke="url(#iconGrad2)" stroke-width="9.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M61 55 L53 72 L57 93 L65 75 Z" fill="#F8FAFC"/>
+    <path d="M70 58 L93 74 L70 90" stroke="url(#iconGrad2)" stroke-width="9.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M74 47 C86 33, 101 28, 117 35 L134 36 L121 45 L112 80 L71 105 L85 122 L62 105 L103 76 L111 47 C101 40, 89 43, 80 53 L74 47 Z M92 49 L111 41 L107 59 L92 49 Z"
+          fill="url(#iconGrad2)"/>
+  </g>
+</svg>

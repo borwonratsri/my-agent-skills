@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="emeraldGrad" x1="20" y1="14" x2="134" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="60%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background: Deep Slate Navy -->
+  <rect width="520" height="180" rx="24" fill="#0F172A"/>
+
+  <!-- Concept 2 (Dark Mode): The Agile Code Bird (< /> Negative Space Wren) -->
+  <g transform="translate(36, 22)">
+    <!-- Signature Upturned Tail Feather -->
+    <path d="M30 14 C23 24, 22 33, 28 42 L48 64 L57 57 L30 14 Z" fill="url(#emeraldGrad)"/>
+
+    <!-- Left Code Bracket '<' -->
+    <path d="M46 58 L22 74 L46 90" stroke="url(#emeraldGrad)" stroke-width="9.5" stroke-linecap="square" stroke-linejoin="miter"/>
+
+    <!-- Center Code Slash '|' (Diamond Blade) -->
+    <path d="M61 55 L53 72 L57 93 L65 75 Z" fill="#34D399"/>
+
+    <!-- Right Code Bracket '>' (Inner Wing) -->
+    <path d="M70 58 L93 74 L70 90" stroke="url(#emeraldGrad)" stroke-width="9.5" stroke-linecap="square" stroke-linejoin="miter"/>
+
+    <!-- Head, Beak, Cheek Cutout & Sweeping Breast -->
+    <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M74 47 C86 33, 101 28, 117 35 L134 36 L121 45 L112 80 L71 105 L85 122 L62 105 L103 76 L111 47 C101 40, 89 43, 80 53 L74 47 Z M92 49 L111 41 L107 59 L92 49 Z"
+          fill="url(#emeraldGrad)"/>
+  </g>
+
+  <!-- Wordmark: Wren -->
+  <g transform="translate(196, 52)">
+    <text x="0" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="72" font-weight="800" fill="#F8FAFC" letter-spacing="-2.5">Wren</text>
+    <circle cx="192" cy="50" r="7" fill="#10B981"/>
+  </g>
+</svg>
